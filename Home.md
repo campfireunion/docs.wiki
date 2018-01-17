@@ -1,4 +1,6 @@
-This repository hosts the Flipside user manual / online documentation.
+This repository hosts the Flipside user manual / online documentation, available at:
+
+https://www.flipsidexr.com/docs
 
 To make changes to the documentation:
 
