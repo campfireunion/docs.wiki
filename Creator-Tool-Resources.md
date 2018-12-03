@@ -17,7 +17,7 @@
 * [Poliigon](https://www.poliigon.com/) (not free)
 * [Quixel Megascans](https://megascans.se/) (not free)
 
-## Tools to make avatars ##
+## Tools to make avatars / characters ##
 * [Mixamo](https://www.mixamo.com/)
 * [Daz3D](https://www.daz3d.com/)
 * [Character Creator](https://www.reallusion.com/character-creator/)
