@@ -2,7 +2,7 @@
 * https://www.vg-resource.com/
 * https://realtimevfx.com/
 
-## Free sets and characters ##
+## Sets and characters ##
 * [Sketchfab](https://sketchfab.com/)
 * [Sketchfab user juanmendoza](https://sketchfab.com/juanmendoza/collections/vr-chat-avatars)
 * [Google Poly](https://poly.google.com)
