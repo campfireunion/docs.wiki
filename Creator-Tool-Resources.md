@@ -13,9 +13,9 @@
 * [Tumblr ](https://www.tumblr.com/search/avatars+vrchat)
 
 ## Patterns for textures ##
-* [Pattern Cooler](https://patterncooler.com/) (by donation)
-* [Poliigon](https://www.poliigon.com/) (not free)
-* [Quixel Megascans](https://megascans.se/) (not free)
+* [Pattern Cooler](https://patterncooler.com/)
+* [Poliigon](https://www.poliigon.com/)
+* [Quixel Megascans](https://megascans.se/)
 
 ## Tools to make avatars / characters ##
 * [Mixamo](https://www.mixamo.com/)
