@@ -2,7 +2,7 @@
 * https://www.vg-resource.com/
 * https://realtimevfx.com/
 
-##Free sets and characters##
+## Free sets and characters ##
 * [Sketchfab](https://sketchfab.com/)
 * [Sketchfab user juanmendoza](https://sketchfab.com/juanmendoza/collections/vr-chat-avatars)
 * [Google Poly](https://poly.google.com)
@@ -12,12 +12,12 @@
 * [VRCmods](https://vrcmods.com/)
 * [Tumblr ](https://www.tumblr.com/search/avatars+vrchat)
 
-##Patterns for textures##
+## Patterns for textures ##
 * [Pattern Cooler](https://patterncooler.com/) (by donation)
 * [Poliigon](https://www.poliigon.com/) (not free)
 * [Quixel Megascans](https://megascans.se/) (not free)
 
-##Tools to make avatars##
+## Tools to make avatars ##
 * [Mixamo](https://www.mixamo.com/)
 * [Daz3D](https://www.daz3d.com/)
 * [Character Creator](https://www.reallusion.com/character-creator/)
