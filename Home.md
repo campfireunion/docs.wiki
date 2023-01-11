@@ -12,6 +12,8 @@ https://www.flipsidexr.com/docs
 
 The [staging website's documentation](https://staging.flipsidexr.com/docs) should update within 1-2 minutes.
 
+> Note: Linked files should live _on the live website_ and be linked by their full URLs so that links don't break when the latest documentation is published to the live website.
+
 ## Live site updates
 
 To make changes to the **live** website documentation:
